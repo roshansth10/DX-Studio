@@ -663,31 +663,6 @@ export const TEAM_MEMBERS: TeamMember[] = [
     },
   },
   {
-    id: "aachal-shrestha",
-    number: "02",
-    name: "Aachal Shrestha",
-    role: "Backend Lead",
-    department: "engineering",
-    location: "Kathmandu, Nepal",
-    bio: "Building reliable server-side systems, APIs, and data foundations that keep digital products fast, secure, and dependable.",
-    quote:
-      "Strong products are built on infrastructure users never have to think about.",
-    portrait: "/Team Picture/Aachal.jpg",
-    portraitPosition: "center 20%",
-    experience: "Backend Engineering",
-    specialties: [
-      "API Development",
-      "Databases",
-      "Server Architecture",
-      "Security",
-    ],
-    ledProjects: ["Zentrix"],
-    socials: {
-      linkedin: "https://linkedin.com",
-      github: "https://github.com",
-    },
-  },
-  {
     id: "shrishma-poudel",
     number: "03",
     name: "Shrishma Poudel",
