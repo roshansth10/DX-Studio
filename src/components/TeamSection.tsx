@@ -11,7 +11,7 @@ const TEAM_SECTIONS = [
   {
     id: "team-leads",
     title: "Team Leads",
-    memberIds: ["shrishma-poudel", "aachal", "ashim-paudel"],
+    memberIds: ["aachal", "ashim-paudel", "shrishma-poudel"],
   },
   {
     id: "management",
