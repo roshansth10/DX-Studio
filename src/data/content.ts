@@ -343,6 +343,35 @@ export const PROJECTS: ProjectItem[] = [
     stats: { label: "Focus", value: "Gym & Fitness" },
     link: "https://altitudefitness.dxcreativestudio.com/",
   },
+  {
+    id: "saal-and-silt",
+    number: "11",
+    title: "Saal & Silt",
+    client: "Saal & Silt — A Chitwan Wilderness Retreat",
+    category: "Hospitality / Travel & Wilderness",
+    shortCategory: "Wilderness Retreat",
+    portfolioCategory: "Travel & Trek",
+    year: "2026",
+    tagline: "A slower way into the wild.",
+    description:
+      "A nature-led digital retreat experience for Saal & Silt, designed to bring travelers closer to the forests, rivers, wildlife, and Tharu heritage of Chitwan. The immersive website combines editorial destination storytelling, sustainable hospitality principles, accommodation discovery, and responsible wilderness experiences.",
+    metrics: [
+      "Immersive Chitwan Storytelling",
+      "Nature-Led Visual Experience",
+      "Responsible Travel Principles",
+    ],
+    deliverables: [
+      "Hospitality Website",
+      "Retreat Experience Showcase",
+      "Destination & Wildlife Content",
+      "Responsive Booking Preview",
+    ],
+    image: "/image/saalandsilt.png",
+    aspect: "wide",
+    colorAccent: "#A16207",
+    stats: { label: "Protected Core", value: "93,200 ha" },
+    link: "https://saalandsilt.dxcreativestudio.com/",
+  },
 ];
 
 export const SERVICES: ServiceItem[] = [
