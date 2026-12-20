@@ -868,9 +868,6 @@ export const ContactPage: React.FC<PageProps> = ({ theme, onOpenContact }) => (
               </span>
               <p className="mt-3 max-w-md font-heading text-2xl font-bold leading-tight sm:text-3xl">
                 Kathmandu, Nepal
-                <span className="block text-base font-medium theme-text-muted sm:text-lg">
-                  Goldhunga, Tarkeshwor-5
-                </span>
               </p>
             </div>
           </div>
