@@ -873,7 +873,7 @@ export const ContactPage: React.FC<PageProps> = ({ theme, onOpenContact }) => (
           </div>
           <div className="lg:col-span-5 overflow-hidden border theme-border gsap-heading-reveal">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3209.1522171328875!2d85.2902064!3d27.748547999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb18b5aa6a5107%3A0xdcaa504ec372fcbc!2s5%20Goldhunga%20Rd%2C%20Tarakeshwar%2C%20Bagmati%20Province%2044600!5e1!3m2!1sen!2snp!4v1795070575223!5m2!1sen!2snp"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51365.090313882254!2d85.28493296985795!3d27.70895425219266!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb198a307baabf%3A0xb5137c1bf18db1ea!2sKathmandu%2C%20Bagmati%20Province%2044600!5e1!3m2!1sen!2snp!4v1797778777159!5m2!1sen!2snp"
               width="600"
               height="450"
               className="h-72 w-full border-0 lg:h-full lg:min-h-72"
