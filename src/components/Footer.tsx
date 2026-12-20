@@ -107,6 +107,18 @@ export const Footer: React.FC<FooterProps> = ({ theme }) => {
             <ul className="space-y-2.5">
               <li>
                 <a
+                  href="/"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    navigateTo("/");
+                  }}
+                  className="hover:text-blue-600 transition-colors"
+                >
+                  Home
+                </a>
+              </li>
+              <li>
+                <a
                   href="/work"
                   onClick={(e) => {
                     e.preventDefault();
@@ -251,7 +263,7 @@ export const Footer: React.FC<FooterProps> = ({ theme }) => {
               <div className="font-medium text-sm sm:text-base">
                 Kathmandu, Nepal
               </div>
-              <div className="text-xs font-bold sm:text-sm">
+              <div className="text-xs sm:text-sm">
                 Working Hours: Mon - Fri, 10 AM - 5 PM
               </div>
               <div className="mt-3 inline-flex items-center gap-2 rounded-lg border border-inherit px-3.5 py-2 font-mono text-[13px] whitespace-nowrap w-fit">

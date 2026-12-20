@@ -128,6 +128,7 @@ export const Navigation: React.FC<NavigationProps> = ({
   ];
 
   const navGroups: NavigationGroup[] = [
+    { label: "Home", href: "/" },
     { label: t.nav.work, href: "/work" },
     { label: t.nav.services, href: "/services" },
     {
