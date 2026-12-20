@@ -251,8 +251,9 @@ export const Footer: React.FC<FooterProps> = ({ theme }) => {
               <div className="font-medium text-sm sm:text-base">
                 Kathmandu, Nepal
               </div>
-              <div className="text-xs font-bold sm:text-sm">
-                Working Hours: Mon - Fri, 10 AM - 5 PM
+              <div className="text-xs sm:text-sm">
+                <span className="font-bold">Working Hours:</span>{" "}
+                <span>Mon - Fri, 10 AM - 5 PM</span>
               </div>
               <div className="mt-3 inline-flex items-center gap-2 rounded-lg border border-inherit px-3.5 py-2 font-mono text-[13px] whitespace-nowrap w-fit">
                 <Clock className="h-3.5 w-3.5 text-blue-600 shrink-0" />
